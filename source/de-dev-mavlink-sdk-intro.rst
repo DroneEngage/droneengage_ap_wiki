@@ -66,8 +66,6 @@ Features
 **Autopilot Compatibility**
 
 - ArduPilot support (Copter, Plane, Rover)
-- PX4 support
-- Automatic handling of firmware differences
 - High-latency satellite link support
 
 Project Structure
@@ -143,4 +141,3 @@ Related Projects
 
 - `MAVLink <https://mavlink.io/>`_ - MAVLink protocol
 - `ArduPilot <https://ardupilot.org/>`_ - ArduPilot autopilot
-- `PX4 <https://px4.io/>`_ - PX4 autopilot

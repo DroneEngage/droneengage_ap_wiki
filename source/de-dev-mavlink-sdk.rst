@@ -32,7 +32,7 @@ The MAVLink SDK provides:
 - **Command Interface**: High-level API for common drone operations
 - **C++17**: Modern C++ with smart pointers and RAII patterns
 - **Singleton Pattern**: Easy access to SDK components
-- **ArduPilot & PX4 Support**: Compatible with both autopilot firmwares
+- **ArduPilot Support**: Compatible with ArduPilot firmware
 
 Documentation Sections
 ----------------------

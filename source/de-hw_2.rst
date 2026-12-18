@@ -12,7 +12,7 @@ Requirements
 
 - Raspberry Pi (Zero W, Zero 2 W, 3, 4, or 5)
 - 4G/LTE USB modem or HAT for internet connectivity
-- Ardupilot or PX4 flight controller
+- ArduPilot flight controller
 - DroneEngage account and Access Code from `cloud.ardupilot.org <https://cloud.ardupilot.org>`_
 
 **Optional:**

@@ -1,6 +1,6 @@
 # MAVLink Module
 
-The **MAVLink Module** (`de_mavlink`, binary `de_ardupilot`) is the bridge between your flight controller and the rest of the DroneEngage system. It runs on the companion computer (for example, a Raspberry Pi) and talks to ArduPilot or PX4 over MAVLink.
+The **MAVLink Module** (`de_mavlink`, binary `de_ardupilot`) is the bridge between your flight controller and the rest of the DroneEngage system. It runs on the companion computer (for example, a Raspberry Pi) and talks to ArduPilot over MAVLink.
 
 ## What it does
 
@@ -12,7 +12,7 @@ The **MAVLink Module** (`de_mavlink`, binary `de_ardupilot`) is the bridge betwe
 
 ## Supported vehicles and firmware
 
-- **Firmware**: ArduPilot, PX4.
+- **Firmware**: ArduPilot.
 - **Vehicle types**: quadcopter, plane, rover, boat, helicopter, submarine, VTOL, and more.
 
 ## Quick links
