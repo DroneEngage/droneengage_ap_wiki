@@ -18,7 +18,7 @@ General Questions
 
 **Q: What hardware do I need?**
 
-A: A Raspberry Pi (Zero W, Zero 2 W, 3, 4, or 5) or Radxa board, a 4G/LTE modem, and an Ardupilot or PX4 flight controller. See :ref:`de-what-is` for full requirements.
+A: A Raspberry Pi (Zero W, Zero 2 W, 3, 4, or 5) or Radxa board, a 4G/LTE modem, and an ArduPilot flight controller. See :ref:`de-what-is` for full requirements.
 
 **Q: Do I need an account?**
 

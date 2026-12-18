@@ -4,7 +4,7 @@
 What is DroneEngage?
 ======================
 
-DroneEngage is a professional, cloud-based companion computer ecosystem designed for ArduPilot and PX4-based vehicles. It leverages cellular networks (4G/LTE/5G) and the internet to provide unlimited-range telemetry, high-definition video streaming, and advanced fleet management.
+DroneEngage is a professional, cloud-based companion computer ecosystem designed for ArduPilot-based vehicles. It leverages cellular networks (4G/LTE/5G) and the internet to provide unlimited-range telemetry, high-definition video streaming, and advanced fleet management.
 
 DroneEngage is the Raspberry-Pi-based sibling to `Andruav <https://cloud.ardupilot.org/andruav-index.html>`_ in the Ardupilot Cloud EcoSystem: where Andruav turns an Android phone into your companion computer, DroneEngage moves that role onto a dedicated single-board computer, offering a modular and robust architecture for enterprise and long-range drone operations.
 
@@ -73,7 +73,7 @@ Requirements
 - Raspberry Pi (Zero W, Zero 2 W, 3, 4, or 5)
 - Radxa Board (Rock Pi 5, etc.) for more powerful processing.
 - 4G/LTE USB modem or HAT for internet connectivity
-- Ardupilot or PX4 flight controller
+- ArduPilot flight controller
 - DroneEngage account and Access Code from `cloud.ardupilot.org <https://cloud.ardupilot.org>`_
 
 **Optional:**
