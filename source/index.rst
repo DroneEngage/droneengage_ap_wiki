@@ -1,7 +1,7 @@
 Ardupilot Cloud
 ===============
 
-Cloud-connected companion computers for Ardupilot and PX4 drones: unlimited-range
+Cloud-connected companion computers for ArduPilot drones: unlimited-range
 telemetry, live video, and fleet control over the internet — no radio link required.
 Two products, one cloud server, one WebClient. Pick the one that matches your hardware.
 

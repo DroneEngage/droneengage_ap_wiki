@@ -107,7 +107,7 @@ DroneEngage is a distributed drone management ecosystem that enables remote moni
 
 ### 4. MAVLink Module (`droneengage_mavlink`)
 
-**Purpose**: Bridge between Ardupilot/PX4 flight controllers and the DroneEngage ecosystem. Runs on companion computers (e.g., Raspberry Pi) and communicates with flight controllers via MAVLink protocol.
+**Purpose**: Bridge between ArduPilot flight controllers and the DroneEngage ecosystem. Runs on companion computers (e.g., Raspberry Pi) and communicates with flight controllers via MAVLink protocol.
 
 **Tech Stack**:
 - Language: C++17
@@ -128,7 +128,7 @@ DroneEngage is a distributed drone management ecosystem that enables remote moni
 
 **Key Features**:
 - **Vehicle Types**: Quad, Plane, Rover, Heli, Boat, Submarine, VTOL, etc.
-- **Flight Modes**: RTL, GUIDED, AUTO, LOITER, LAND, TAKEOFF, and PX4-specific modes
+- **Flight Modes**: RTL, GUIDED, AUTO, LOITER, LAND, and TAKEOFF
 - **RC Override**: Joystick control, channel freezing, smart RC mapping
 - **Follow-Me**: PID-based tracking with Kalman filtering
 - **Swarm**: Leader-follower formation flying

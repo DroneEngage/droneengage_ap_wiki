@@ -14,7 +14,7 @@ MAVLink Module Technicals
 Overview
 --------
 
-DroneEngage MAVLink (DE MAVLink) is the most important DroneEngage plugin, serving as the bridge between Ardupilot/PX4 flight controllers and the DroneEngage ecosystem. It runs on companion computers (e.g., Raspberry Pi) and communicates with flight controllers via MAVLink protocol while interfacing with the DroneEngage Communication broker via UDP. This module is part of the Ardupilot Cloud Eco System and provides Linux-based drone control capabilities.
+DroneEngage MAVLink (DE MAVLink) is the most important DroneEngage plugin, serving as the bridge between ArduPilot flight controllers and the DroneEngage ecosystem. It runs on companion computers (e.g., Raspberry Pi) and communicates with flight controllers via MAVLink protocol while interfacing with the DroneEngage Communication broker via UDP. This module is part of the Ardupilot Cloud Eco System and provides Linux-based drone control capabilities.
 
 Tech Stack
 ----------
@@ -60,7 +60,7 @@ DE MAVLink operates as a plugin to the DroneEngage Communication broker:
 
 - Main application logic
 - RC channel handling and override
-- Mode management (ArduPilot and PX4 modes)
+- Mode management (ArduPilot modes)
 - Vehicle state tracking
 
 4. Message Parser (\ ``src/fcb_andruav_message_parser.cpp/hpp``\ )
@@ -74,7 +74,7 @@ Key Features
 ~~~~~~~~~~~~
 
 - **Vehicle Types**: Quad, Plane, Rover, Heli, Boat, Submarine, VTOL, etc.
-- **Flight Modes**: RTL, GUIDED, AUTO, LOITER, LAND, TAKEOFF, and PX4-specific modes
+- **Flight Modes**: RTL, GUIDED, AUTO, LOITER, LAND, and TAKEOFF
 - **RC Override**: Joystick control, channel freezing, smart RC mapping
 - **Follow-Me**: PID-based tracking for quadcopters and planes with Kalman filtering
 - **Swarm**: Leader-follower formation flying
@@ -264,9 +264,7 @@ Vehicle Types
 Flight Modes
 ~~~~~~~~~~~~
 
-- **ArduPilot Modes**: RTL, GUIDED, AUTO, LOITER, LAND, TAKEOFF, STABILIZE, etc.
-- **PX4 Modes**: MANUAL, ALT_HOLD, AUTO_TAKEOFF, AUTO_MISSION, AUTO_RTL, etc.
-- Mode conversion between ArduPilot and PX4
+- **ArduPilot Modes**: RTL, GUIDED, AUTO, LOITER, LAND, and TAKEOFF
 
 RC Override Actions
 ~~~~~~~~~~~~~~~~~~~
